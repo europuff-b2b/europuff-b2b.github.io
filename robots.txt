@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://europuff-b2b.github.io/sitemap.xml
