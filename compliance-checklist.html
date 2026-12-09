@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2026 UN38.3 Air Freight &amp; EU-CEG Pre-Shipment Audit Checklist | EuroPuff B2B</title>
+  <meta name="description" content="Interactive 10-point EU B2B import readiness audit covering UN38.3 T1-T7 lithium test summaries, Air MSDS, CE EMC, RoHS 2.0, GC-MS COA, and EU-CEG EC-ID validation." />
+  <link rel="canonical" href="https://europuff-b2b.github.io/compliance-checklist.html" />
+  <meta name="robots" content="index, follow" />
+  <style>
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:#f8fafc; color:#0f172a; line-height:1.65; }
+    header { background:#0f172a; color:#fff; padding:16px 20px; border-bottom:3px solid #0284c7; }
+    .wrap { max-width:900px; margin:0 auto; padding:0 18px; }
+    a { color:#0284c7; }
+    header a { color:#cbd5e1; text-decoration:none; margin-right:16px; font-size:14px; font-weight:500; }
+    .card { background:#fff; border:1px solid #e2e8f0; border-radius:10px; padding:22px; margin:24px 0; }
+    .chk { display:flex; align-items:flex-start; gap:12px; padding:10px 0; border-bottom:1px solid #f1f5f9; }
+    .chk:last-child { border-bottom:none; }
+    .chk input { margin-top:5px; transform:scale(1.2); }
+    .meter-wrap { background:#e2e8f0; border-radius:999px; height:14px; overflow:hidden; margin:12px 0; }
+    .meter-bar { background:#0284c7; height:100%; width:0%; transition:width .25s ease; }
+    img { max-width:100%; height:auto; border-radius:8px; display:block; margin:14px 0; }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="https://europuff-b2b.github.io/" style="color:#fff;font-weight:700;">← Back to EU Air DDP Calculator</a>
+    <a href="https://europuffb2b.com/certifications/">EuroPuff Certifications</a>
+    <a href="https://europuffb2b.com/eu-tpd-2ml-ec-id-registration-compliance-checklist-2026/">2026 EU-CEG Guide</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="card">
+    <h1 style="margin-top:0;">Interactive 10-Point EU Hardware &amp; Air Freight Readiness Audit</h1>
+    <p>Check off the verification records held on file for your current supplier batch before booking Shenzhen-to-EU air cargo:</p>
+    <img src="https://europuffb2b.com/wp-content/themes/rankforge-seo-geo/assets/images/compliance/specimen-un383-air.webp" alt="UN38.3 Air DDP Compliance Verification" />
+
+    <div style="background:#0f172a;color:#fff;padding:14px 18px;border-radius:8px;margin-bottom:16px;">
+      <strong>Batch Dispatch Readiness Score: <span id="scoreText">0% (0 / 10 verified)</span></strong>
+      <div class="meter-wrap"><div class="meter-bar" id="scoreBar"></div></div>
+    </div>
+
+    <div id="checklist">
+      <label class="chk"><input type="checkbox" /> <span><strong>1. UN38.3 (Sections T1–T7) Summary:</strong> Valid test report matching the exact integrated lithium cell capacity (mAh / Wh).</span></label>
+      <label class="chk"><input type="checkbox" /> <span><strong>2. Current-Year Air Cargo MSDS:</strong> Signed 16-section Material Safety Data Sheet valid for the current shipping calendar year.</span></label>
+      <label class="chk"><input type="checkbox" /> <span><strong>3. IEC 62133-2 Battery Safety:</strong> Overcharge protection verification for USB Type-C charging PCBs.</span></label>
+      <label class="chk"><input type="checkbox" /> <span><strong>4. CE EMC (2014/30/EU) &amp; RoHS 2.0 (2011/65/EU):</strong> Hardware electromagnetic and restricted-substance compliance on file.</span></label>
+      <label class="chk"><input type="checkbox" /> <span><strong>5. Vacuum-Chamber Pressure Check:</strong> Pre-shipment negative-pressure test preventing airway leaks at cruising altitude.</span></label>
+      <label class="chk"><input type="checkbox" /> <span><strong>6. AQL 0.65 / 2.5 Sampling Log:</strong> Statistical quality audit from sealed export lot prior to palletization.</span></label>
+      <label class="chk"><input type="checkbox" /> <span><strong>7. EORI &amp; HS 8543.40 Clearance Alignment:</strong> Pre-cleared DDP entry matching commercial invoice net/gross weights.</span></label>
+      <label class="chk"><input type="checkbox" /> <span><strong>8. EU-CEG EC-ID &amp; 6-Month Standstill (TPD 2ml SKUs):</strong> Verified active notification in target destination member states.</span></label>
+      <label class="chk"><input type="checkbox" /> <span><strong>9. GC-MS Batch Emission COA:</strong> Screening confirming absence of diacetyl, vitamin E acetate, and heavy-metal leaching.</span></label>
+      <label class="chk"><input type="checkbox" /> <span><strong>10. Serialized Carton QR &amp; 48h DOA RMA:</strong> Outer box lot tracking tied to rapid defect replacement credits.</span></label>
+    </div>
+
+    <p style="margin-top:20px;">Need missing compliance dossiers or trial allocations? Inspect full batch documentation standards at <a href="https://europuffb2b.com/certifications/">europuffb2b.com/certifications/</a>, read our <a href="https://europuffb2b.com/eu-tpd-2ml-ec-id-registration-compliance-checklist-2026/">2026 EU TPD 2ml &amp; EU-CEG Checklist</a>, or explore regional portals in <a href="https://europuffb2b.com/de/">Germany</a>, <a href="https://europuffb2b.com/pl/">Poland</a>, and <a href="https://europuffb2b.com/fr/">France</a>.</p>
+  </div>
+</main>
+
+<script>
+(function(){
+  var boxes = document.querySelectorAll('#checklist input[type="checkbox"]');
+  function update(){
+    var checked = 0;
+    boxes.forEach(function(b){ if (b.checked) checked++; });
+    var pct = Math.round((checked / boxes.length) * 100);
+    document.getElementById('scoreText').textContent = pct + '% (' + checked + ' / ' + boxes.length + ' verified)';
+    document.getElementById('scoreBar').style.width = pct + '%';
+  }
+  boxes.forEach(function(b){ b.addEventListener('change', update); });
+})();
+</script>
+</body>
+</html>
